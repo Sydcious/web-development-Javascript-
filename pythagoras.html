@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    //This is where we write the java script code
+    const number1 = prompt('Enter your first side ');
+    const number2 = prompt('Enter your second side ');
+    function thirdSide(num1,num2){
+        let cSquared = (num1*num1)+(num2*num2);
+        let c = cSquared**0.5;
+        return c;
+    }
+    alert(`the hypotenuse is ${thirdSide(number1,number2)}`);
+</script>
+</html>
