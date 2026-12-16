@@ -9,12 +9,52 @@
     <script>
         //Javascript code 
         //create an array 
-        list = ["Milk","Bread","Apples"];
+        let list = ["Milk","Bread","Apples"];
         console.log(`list length: ${list.length}`);
 
         for( let r=0;r<list.length;r++){
             console.log(`item ${r}: ${list[r]}`);
         }
+        //You can now update the elements on the list 
+        list[1]='Bananas';
+        console.log(list);
+        //to add new elements to the arraylist you can use the push method 
+        console.log(list.push('Tomato'));
+        console.log(list);
+        //Note that the push method returns the length of the array
+        //We also have the splice method which allows us to add elements to a specific index and allows us to delete elements after that index if we want to remove them 
+         list.splice(1,1,'Coke','Meat');
+         list.push(89);
+         console.log(list);
+        
+        //Moving to removing elements in an array 
+        //The pop method can be used to remove the last element in an array
+        console.log(list.pop());//returns the element being removed from the list 
+        console.log(list);
+        //You can use the shift method to remove the 1st element 
+        console.log(list.shift());//returns the first element in the array
+        console.log(list);
+        //we can also use the splice method to remove elements in an array 
+        list.splice(0,2);//Will delete all the elements in the array 
+        console.log(list);
+        //Or you can use the delete keyword to remove elements in an array
+        delete list[0];
+        console.log(list);
+        //We also have the find method for searching for a value in an array 
+        //We can also sort array using the sort method 
+        list.push('Eggs');
+        list.push('Cereal');
+        list.push('Cookies');
+        list.push(88);
+        console.log(list);
+        list.sort();
+        console.log(list);
+        //We can also reverse the elements in an array using the reverse method 
+        console.log(list.reverse());
+        //Multi dimensional arrays 2D arrays 
+        //A 2D array can be visualized as an array of arrays 
+        let multiArray = [[2,3,5],['Banana','Sugar','Cake'],['Cartoon Network','Disney','SuperSport']];
+        console.log(multiArray[0][1]);
 
     </script>
 </body>
